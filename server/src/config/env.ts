@@ -37,3 +37,13 @@ export const env = {
   corsOrigins,
   uploadDir: path.resolve(process.cwd(), 'uploads'),
 };
+// 临时诊断日志：检查 Render 环境变量是否注入成功
+console.log('[ENV CHECK] DB Config:', {
+  dbHost: env.dbHost,
+  dbPort: env.dbPort,
+  dbUser: env.dbUser,
+  dbName: env.dbName,
+  hasPassword: Boolean(env.dbPassword),
+  passwordLength: env.dbPassword.length,
+  corsOrigins: env.corsOrigins,
+});
